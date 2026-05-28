@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Análise de Funcionários</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Análise de Funcionários</h1>
+
+  <p>
+    Classificação inteligente de funcionários por agrupamento
+  </p>
+
+  <!-- PRODUTIVIDADE -->
+
+  <label>Produtividade (%)</label>
+
+  <input
+    type="number"
+    id="produtividade"
+    placeholder="Ex: 85"
+  >
+
+
+  <!-- ATRASOS -->
+
+  <label>Quantidade de atrasos</label>
+
+  <input
+    type="number"
+    id="atrasos"
+    placeholder="Ex: 3"
+  >
+
+  <!-- TEMPO DE EMPRESA -->
+
+  <label>Tempo de empresa (anos)</label>
+
+  <input
+    type="number"
+    id="tempoEmpresa"
+    placeholder="Ex: 5"
+  >
+
+  <!-- SATISFAÇÃO -->
+
+  <label>Nível de satisfação</label>
+
+  <select id="satisfacao">
+
+    <option value="baixa">
+      Baixa
+    </option>
+
+    <option value="media">
+      Média
+    </option>
+
+    <option value="alta">
+      Alta
+    </option>
+
+  </select>
+
+
+  <!-- FALTAS -->
+
+  <label>Quantidade de faltas</label>
+
+  <input
+    type="number"
+    id="faltas"
+    placeholder="Ex: 2"
+  >
+
+
+  <!-- BOTÃO -->
+
+  <button onclick="classificarFuncionario()">
+
+    Classificar Funcionário
+
+  </button>
+
+
+  <!-- RESULTADO -->
+
+  <div id="resultado"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
